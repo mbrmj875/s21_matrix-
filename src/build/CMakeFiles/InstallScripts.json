@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/cmake_install.cmake",
+		"/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-build/cmake_install.cmake",
+		"/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-build/googletest/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

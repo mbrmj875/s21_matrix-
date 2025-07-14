@@ -1,0 +1,5 @@
+if(EXISTS "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test[1]_tests.cmake")
+  include("/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test[1]_tests.cmake")
+else()
+  add_test(s21matrix_test_NOT_BUILT s21matrix_test_NOT_BUILT)
+endif()

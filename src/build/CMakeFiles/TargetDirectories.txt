@@ -1,0 +1,13 @@
+/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/CMakeFiles/s21matrix_lib.dir
+/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/CMakeFiles/s21matrix_test.dir
+/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/CMakeFiles/test.dir
+/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/CMakeFiles/edit_cache.dir
+/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/CMakeFiles/rebuild_cache.dir
+/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-build/CMakeFiles/test.dir
+/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-build/CMakeFiles/edit_cache.dir
+/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-build/CMakeFiles/rebuild_cache.dir
+/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-build/googletest/CMakeFiles/gtest.dir
+/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir
+/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-build/googletest/CMakeFiles/test.dir
+/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-build/googletest/CMakeFiles/edit_cache.dir
+/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-build/googletest/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libs21matrix_lib.a CMakeFiles/s21matrix_lib.dir/s21_matrix_oop.cpp.o
+/usr/bin/ranlib libs21matrix_lib.a

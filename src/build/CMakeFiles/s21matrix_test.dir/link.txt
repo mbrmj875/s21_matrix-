@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/s21matrix_test.dir/test.cpp.o -o s21matrix_test  libs21matrix_lib.a lib/libgtest_main.a lib/libgtest.a

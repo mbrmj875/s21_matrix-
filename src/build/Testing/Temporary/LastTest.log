@@ -1,0 +1,678 @@
+Start testing: Jul 15 01:34 MSK
+----------------------------------------------------------
+1/25 Testing: Constructor.Default
+1/25 Test: Constructor.Default
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Constructor.Default" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Constructor.Default" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Constructor.Default
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Constructor
+[ RUN      ] Constructor.Default
+[       OK ] Constructor.Default (0 ms)
+[----------] 1 test from Constructor (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Constructor.Default" end time: Jul 15 01:34 MSK
+"Constructor.Default" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/25 Testing: Constructor.RowsCols
+2/25 Test: Constructor.RowsCols
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Constructor.RowsCols" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Constructor.RowsCols" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Constructor.RowsCols
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Constructor
+[ RUN      ] Constructor.RowsCols
+[       OK ] Constructor.RowsCols (0 ms)
+[----------] 1 test from Constructor (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Constructor.RowsCols" end time: Jul 15 01:34 MSK
+"Constructor.RowsCols" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/25 Testing: Constructor.PreAllocatedMatrix
+3/25 Test: Constructor.PreAllocatedMatrix
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Constructor.PreAllocatedMatrix" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Constructor.PreAllocatedMatrix" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Constructor.PreAllocatedMatrix
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Constructor
+[ RUN      ] Constructor.PreAllocatedMatrix
+[       OK ] Constructor.PreAllocatedMatrix (0 ms)
+[----------] 1 test from Constructor (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Constructor.PreAllocatedMatrix" end time: Jul 15 01:34 MSK
+"Constructor.PreAllocatedMatrix" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/25 Testing: Constructor.Copy
+4/25 Test: Constructor.Copy
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Constructor.Copy" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Constructor.Copy" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Constructor.Copy
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Constructor
+[ RUN      ] Constructor.Copy
+[       OK ] Constructor.Copy (0 ms)
+[----------] 1 test from Constructor (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Constructor.Copy" end time: Jul 15 01:34 MSK
+"Constructor.Copy" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/25 Testing: Constructor.Move
+5/25 Test: Constructor.Move
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Constructor.Move" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Constructor.Move" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Constructor.Move
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Constructor
+[ RUN      ] Constructor.Move
+[       OK ] Constructor.Move (0 ms)
+[----------] 1 test from Constructor (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Constructor.Move" end time: Jul 15 01:34 MSK
+"Constructor.Move" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/25 Testing: Operator.Parenthesis
+6/25 Test: Operator.Parenthesis
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Operator.Parenthesis" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Operator.Parenthesis" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Operator.Parenthesis
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Operator
+[ RUN      ] Operator.Parenthesis
+[       OK ] Operator.Parenthesis (0 ms)
+[----------] 1 test from Operator (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Operator.Parenthesis" end time: Jul 15 01:34 MSK
+"Operator.Parenthesis" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/25 Testing: Operator.Plus
+7/25 Test: Operator.Plus
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Operator.Plus" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Operator.Plus" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Operator.Plus
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Operator
+[ RUN      ] Operator.Plus
+[       OK ] Operator.Plus (0 ms)
+[----------] 1 test from Operator (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Operator.Plus" end time: Jul 15 01:34 MSK
+"Operator.Plus" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/25 Testing: Operator.Minus
+8/25 Test: Operator.Minus
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Operator.Minus" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Operator.Minus" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Operator.Minus
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Operator
+[ RUN      ] Operator.Minus
+[       OK ] Operator.Minus (0 ms)
+[----------] 1 test from Operator (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Operator.Minus" end time: Jul 15 01:34 MSK
+"Operator.Minus" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/25 Testing: Operator.MultiplyByNumber
+9/25 Test: Operator.MultiplyByNumber
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Operator.MultiplyByNumber" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Operator.MultiplyByNumber" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Operator.MultiplyByNumber
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Operator
+[ RUN      ] Operator.MultiplyByNumber
+[       OK ] Operator.MultiplyByNumber (0 ms)
+[----------] 1 test from Operator (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Operator.MultiplyByNumber" end time: Jul 15 01:34 MSK
+"Operator.MultiplyByNumber" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/25 Testing: Operator.MultiplyByMatrix
+10/25 Test: Operator.MultiplyByMatrix
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Operator.MultiplyByMatrix" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Operator.MultiplyByMatrix" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Operator.MultiplyByMatrix
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Operator
+[ RUN      ] Operator.MultiplyByMatrix
+[       OK ] Operator.MultiplyByMatrix (0 ms)
+[----------] 1 test from Operator (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Operator.MultiplyByMatrix" end time: Jul 15 01:34 MSK
+"Operator.MultiplyByMatrix" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/25 Testing: Function.At
+11/25 Test: Function.At
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Function.At" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Function.At" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Function.At
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Function
+[ RUN      ] Function.At
+[       OK ] Function.At (0 ms)
+[----------] 1 test from Function (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Function.At" end time: Jul 15 01:34 MSK
+"Function.At" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/25 Testing: Function.EqMatrix
+12/25 Test: Function.EqMatrix
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Function.EqMatrix" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Function.EqMatrix" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Function.EqMatrix
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Function
+[ RUN      ] Function.EqMatrix
+[       OK ] Function.EqMatrix (0 ms)
+[----------] 1 test from Function (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Function.EqMatrix" end time: Jul 15 01:34 MSK
+"Function.EqMatrix" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/25 Testing: Function.SumMatrix
+13/25 Test: Function.SumMatrix
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Function.SumMatrix" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Function.SumMatrix" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Function.SumMatrix
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Function
+[ RUN      ] Function.SumMatrix
+[       OK ] Function.SumMatrix (0 ms)
+[----------] 1 test from Function (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Function.SumMatrix" end time: Jul 15 01:34 MSK
+"Function.SumMatrix" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/25 Testing: Function.SubMatrix
+14/25 Test: Function.SubMatrix
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Function.SubMatrix" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Function.SubMatrix" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Function.SubMatrix
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Function
+[ RUN      ] Function.SubMatrix
+[       OK ] Function.SubMatrix (0 ms)
+[----------] 1 test from Function (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Function.SubMatrix" end time: Jul 15 01:34 MSK
+"Function.SubMatrix" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/25 Testing: Function.MulNumber
+15/25 Test: Function.MulNumber
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Function.MulNumber" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Function.MulNumber" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Function.MulNumber
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Function
+[ RUN      ] Function.MulNumber
+[       OK ] Function.MulNumber (0 ms)
+[----------] 1 test from Function (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Function.MulNumber" end time: Jul 15 01:34 MSK
+"Function.MulNumber" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/25 Testing: Function.MulMatrix
+16/25 Test: Function.MulMatrix
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Function.MulMatrix" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Function.MulMatrix" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Function.MulMatrix
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Function
+[ RUN      ] Function.MulMatrix
+[       OK ] Function.MulMatrix (0 ms)
+[----------] 1 test from Function (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Function.MulMatrix" end time: Jul 15 01:34 MSK
+"Function.MulMatrix" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/25 Testing: Function.Transpose
+17/25 Test: Function.Transpose
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Function.Transpose" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Function.Transpose" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Function.Transpose
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Function
+[ RUN      ] Function.Transpose
+[       OK ] Function.Transpose (0 ms)
+[----------] 1 test from Function (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Function.Transpose" end time: Jul 15 01:34 MSK
+"Function.Transpose" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/25 Testing: Function.Determinant
+18/25 Test: Function.Determinant
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Function.Determinant" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Function.Determinant" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Function.Determinant
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Function
+[ RUN      ] Function.Determinant
+[       OK ] Function.Determinant (0 ms)
+[----------] 1 test from Function (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Function.Determinant" end time: Jul 15 01:34 MSK
+"Function.Determinant" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/25 Testing: Function.Minor
+19/25 Test: Function.Minor
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Function.Minor" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Function.Minor" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Function.Minor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Function
+[ RUN      ] Function.Minor
+[       OK ] Function.Minor (0 ms)
+[----------] 1 test from Function (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Function.Minor" end time: Jul 15 01:34 MSK
+"Function.Minor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/25 Testing: Function.CalcComplements
+20/25 Test: Function.CalcComplements
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Function.CalcComplements" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Function.CalcComplements" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Function.CalcComplements
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Function
+[ RUN      ] Function.CalcComplements
+[       OK ] Function.CalcComplements (0 ms)
+[----------] 1 test from Function (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Function.CalcComplements" end time: Jul 15 01:34 MSK
+"Function.CalcComplements" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/25 Testing: Function.Inverse
+21/25 Test: Function.Inverse
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Function.Inverse" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Function.Inverse" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Function.Inverse
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Function
+[ RUN      ] Function.Inverse
+[       OK ] Function.Inverse (0 ms)
+[----------] 1 test from Function (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Function.Inverse" end time: Jul 15 01:34 MSK
+"Function.Inverse" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/25 Testing: Logic.Equal
+22/25 Test: Logic.Equal
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Logic.Equal" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Logic.Equal" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Logic.Equal
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Logic
+[ RUN      ] Logic.Equal
+[       OK ] Logic.Equal (0 ms)
+[----------] 1 test from Logic (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Logic.Equal" end time: Jul 15 01:34 MSK
+"Logic.Equal" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/25 Testing: Logic.NotEqual
+23/25 Test: Logic.NotEqual
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Logic.NotEqual" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Logic.NotEqual" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Logic.NotEqual
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Logic
+[ RUN      ] Logic.NotEqual
+[       OK ] Logic.NotEqual (0 ms)
+[----------] 1 test from Logic (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Logic.NotEqual" end time: Jul 15 01:34 MSK
+"Logic.NotEqual" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/25 Testing: Setter.SetRow
+24/25 Test: Setter.SetRow
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Setter.SetRow" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Setter.SetRow" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Setter.SetRow
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Setter
+[ RUN      ] Setter.SetRow
+[       OK ] Setter.SetRow (0 ms)
+[----------] 1 test from Setter (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Setter.SetRow" end time: Jul 15 01:34 MSK
+"Setter.SetRow" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/25 Testing: Setter.SetCol
+25/25 Test: Setter.SetCol
+Command: "/Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/s21matrix_test" "--gtest_filter=Setter.SetCol" "--gtest_also_run_disabled_tests"
+Directory: /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build
+"Setter.SetCol" start time: Jul 15 01:34 MSK
+Output:
+----------------------------------------------------------
+Running main() from /Users/mohamed123/Desktop/matrix c++/new/CPP1_s21_matrixplus-1/src/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Setter.SetCol
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Setter
+[ RUN      ] Setter.SetCol
+[       OK ] Setter.SetCol (0 ms)
+[----------] 1 test from Setter (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Setter.SetCol" end time: Jul 15 01:34 MSK
+"Setter.SetCol" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jul 15 01:34 MSK

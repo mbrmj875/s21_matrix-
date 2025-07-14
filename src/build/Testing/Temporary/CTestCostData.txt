@@ -1,0 +1,26 @@
+Constructor.Default 1 0.00506704
+Constructor.RowsCols 1 0.00433625
+Constructor.PreAllocatedMatrix 1 0.00431946
+Constructor.Copy 1 0.0048245
+Constructor.Move 1 0.00457054
+Operator.Parenthesis 1 0.00498392
+Operator.Plus 1 0.00487633
+Operator.Minus 1 0.00491229
+Operator.MultiplyByNumber 1 0.00428637
+Operator.MultiplyByMatrix 1 0.00443863
+Function.At 1 0.00477067
+Function.EqMatrix 1 0.00438087
+Function.SumMatrix 1 0.00424608
+Function.SubMatrix 1 0.00425842
+Function.MulNumber 1 0.00483096
+Function.MulMatrix 1 0.00444625
+Function.Transpose 1 0.00436142
+Function.Determinant 1 0.004748
+Function.Minor 1 0.00441646
+Function.CalcComplements 1 0.00447437
+Function.Inverse 1 0.00455921
+Logic.Equal 1 0.00481708
+Logic.NotEqual 1 0.00427529
+Setter.SetRow 1 0.00426063
+Setter.SetCol 1 0.00478858
+---
